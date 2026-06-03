@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1780518967025,
+    "identificacion": "123467890",
+    "candidato": "Diana",
+    "fecha": "2026-06-03T20:36:07.025Z"
+  },
+  {
+    "id": 1780519048749,
+    "identificacion": "0987654321",
+    "candidato": "Luis",
+    "fecha": "2026-06-03T20:37:28.749Z"
+  },
+  {
+    "id": 1780519070586,
+    "identificacion": "10111213",
+    "candidato": "Andres",
+    "fecha": "2026-06-03T20:37:50.586Z"
+  },
+  {
+    "id": 1780519124177,
+    "identificacion": "1234567890",
+    "candidato": "Luis",
+    "fecha": "2026-06-03T20:38:44.177Z"
+  }
+]

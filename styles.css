@@ -139,3 +139,28 @@ footer {
   background-color: rgba(0, 0, 0, 0.2);
   color: rgb(255, 255, 255);
 }
+
+
+.formulario-candidato input,
+.formulario-candidato textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#mensajeGuardado {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #204730;
+}
+
+.tarjeta-guardada {
+  margin-top: 12px;
+  padding: 12px;
+  border-left: 8px solid #204730;
+  background-color: #F9EEF3;
+  border-radius: 8px;
+}

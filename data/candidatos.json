@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1780343340161,
+    "nombre": "Diana",
+    "rol": "Líder de participación comunitaria",
+    "propuesta": "Promover espacios de participación juvenil y fortalecer la comunicación en la comunidad mediante herramientas digitales.",
+    "estado": "Perfil de práctica académica"
+  },
+  {
+    "id": 1780343408484,
+    "nombre": "Luis",
+    "rol": "Facilitador de proyectos comunitarios digitales",
+    "propuesta": "“Impulsar el uso responsable de plataformas digitales para mejorar la organización y participación juvenil en la comunidad.",
+    "estado": "Perfil de práctica académica"
+  },
+  {
+    "id": 1780344082193,
+    "nombre": "Andres",
+    "rol": "Gestor de comunicación juvenil",
+    "propuesta": "Fomentar la participación activa de jóvenes mediante estrategias digitales claras, inclusivas y responsables.",
+    "estado": "Perfil de práctica académica"
+  }
+]
