@@ -187,7 +187,7 @@ main label {
   display: block;
   margin-top: 12px;
   font-weight: bold;
-  color: #8A1538;
+  color: #204730;
 }
 
 main input,
@@ -204,5 +204,5 @@ main select {
 #mensajeAlerta {
   margin-top: 12px;
   font-weight: bold;
-  color: #8A1538;
+  color: #204730;
 }
